@@ -1,0 +1,45 @@
+[Version]
+signature="$CHICAGO$"
+
+[DefaultInstall]
+CopyFiles = Scheme.Cur
+AddReg    = Scheme.Reg
+
+[DestinationDirs]
+Scheme.Cur = 10,"%CUR_DIR%"
+
+[Scheme.Reg]
+HKCU,"Control Panel\Cursors\Schemes","%SCHEME_NAME%",,"%10%\%CUR_DIR%\%pointer%,%10%\%CUR_DIR%\%help%,%10%\%CUR_DIR%\%work%,%10%\%CUR_DIR%\%busy%,%10%\%CUR_DIR%\%cross%,%10%\%CUR_DIR%\%Text%,%10%\%CUR_DIR%\%Hand%,%10%\%CUR_DIR%\%unavail%,%10%\%CUR_DIR%\%Vert%,%10%\%CUR_DIR%\%Horz%,%10%\%CUR_DIR%\%Dgn1%,%10%\%CUR_DIR%\%Dgn2%,%10%\%CUR_DIR%\%move%,%10%\%CUR_DIR%\%alternate%,%10%\%CUR_DIR%\%link%"
+
+[Scheme.Cur]
+cursor-dark.cur
+cursor-help-dark.cur
+cursor-working-dark.cur
+cursor-precision-dark.cur
+cursor-text-light.cur
+cursor-unavailable-dark.cur
+cursor-resize-v-dark.cur
+cursor-resize-h-dark.cur
+cursor-resize-nesw-dark.cur
+cursor-move-dark.cur
+cursor-link-dark-alt.cur
+cursor-handwriting-dark.cur
+
+[Strings]
+CUR_DIR       = "Cursors\Dot_Cursor"
+SCHEME_NAME   = "Dot Cursor"
+pointer       = "cursor-dark.cur"
+help          = "cursor-help-dark.cur"
+work          = "cursor-working-dark.cur"
+busy          = "cursor-working-dark.cur"
+cross         = "cursor-precision-dark.cur"
+Text          = "cursor-text-light.cur"
+Hand          = "cursor-handwriting-dark.cur"
+unavail       = "cursor-unavailable-dark.cur"
+Vert          = "cursor-resize-v-dark.cur"
+Horz          = "cursor-resize-h-dark.cur"
+Dgn1          = "cursor-resize-nesw-dark.cur"
+Dgn2          = "cursor-resize-nesw-dark.cur"
+move          = "cursor-move-dark.cur"
+alternate     = "cursor-dark.cur"
+link          = "cursor-link-dark-alt.cur"
